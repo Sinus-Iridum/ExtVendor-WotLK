@@ -1,0 +1,35 @@
+ExtVendor for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/ExtVendor-WotLK
+
+v1.34.003
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.34.002
+- Guarded the locale lookup so missing translations do not break the vendor interface.
+
+v1.34.000
+- Scrollable config position memory.
+
+v1.33.000
+- Selector style tab.
+
+v1.32.000
+- New config/StandaloneConfig.lua.
+- English standalone-GUI text.
+- Russian standalone-GUI text.
+
+v1.31.000
+- Repaired bottom edge.
+- Blizzard Default 10-item mouse-wheel paging fixed.
+- Quick Vendor blacklist defaults are now copied instead of accidentally
+  sharing/mutating the default table.
+
+v1.30.000
+- Updated to the new release/versioning design.
+
+v1.5.3
+- Release details unavailable.
+

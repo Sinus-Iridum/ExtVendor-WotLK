@@ -1,0 +1,33 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/ExtVendor-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: Extended Vendor UI |cffffffffv1.5.3
+## Notes: Extends the merchant interface for easier browsing.
+## Notes-ruRU: Расширяет окно торговцев, упрощая работу в ней.
+## Author: Germbread , traslated and adaptation for sirus - Stekolnyu
+## Version: 1.5.3
+## X-Fork-Version: 1.34.003
+## X-ExtVendorBuild: WotLK 3.3.5a v1.34.003
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+## X-Original-Version: 1.5.3
+## X-Original-Author: Germbread , traslated and adaptation for sirus - Stekolnyu
+## X-Original-Interface: 30300
+## SavedVariables: EXTVENDOR_DATA
+## X-Email: germbread@gmail.com
+
+lib\LibStub.lua
+lib\AceLocale-3.0.lua
+
+embeds.xml
+
+
+locale\enUS.lua
+locale\ruRU.lua
+
+QuickVendorConfig\Templates.xml
+
+ExtVendor.xml
+SellJunkPopup.xml
+QuickVendorConfig\QuickVendorConfig.xml
+config\StandaloneConfig.lua

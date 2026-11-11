@@ -1,0 +1,6 @@
+ExtVendor v1.31.000
+
+- Repaired bottom edge.
+- Blizzard Default 10-item mouse-wheel paging fixed.
+- Quick Vendor blacklist defaults are now copied instead of accidentally
+  sharing/mutating the default table.

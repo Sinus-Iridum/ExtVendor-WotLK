@@ -1,0 +1,3 @@
+ExtVendor v1.30.000
+
+- Updated to the new release/versioning design.

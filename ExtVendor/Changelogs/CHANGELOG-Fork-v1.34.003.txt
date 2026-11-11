@@ -1,0 +1,4 @@
+ExtVendor v1.34.003
+
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.

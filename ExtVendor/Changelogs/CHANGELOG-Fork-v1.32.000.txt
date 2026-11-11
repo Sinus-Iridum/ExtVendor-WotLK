@@ -1,0 +1,5 @@
+ExtVendor v1.32.000
+
+- New config/StandaloneConfig.lua.
+- English standalone-GUI text.
+- Russian standalone-GUI text.
